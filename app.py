@@ -137,7 +137,7 @@ about the next five years (2025–2030). They are judgments, not measurements. H
 # ---------- title ----------
 st.title("Who Is Responsible, Who Is Vulnerable?")
 st.caption(
-    "Expert ratings of 7 AI actors across 24 AI risks · Delphi study of 272 experts (Saeri et al., 2026)"
+    "By Shreem Patel . Expert ratings of 7 AI actors across 24 AI risks · Delphi study of 272 experts (Saeri et al., 2026)"
 )
 crumbs = {1: "All actors", 2: f"All actors › {st.session_state.actor}",
           3: f"All actors › … › {st.session_state.risk}"}
